@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_final_project_12/pages/home_page/screens/homev2.dart';
 import 'package:flutter_final_project_12/pages/onboarding/login.dart';
+import 'package:flutter_final_project_12/pages/onboarding/signup_screen.dart';
 import 'package:flutter_final_project_12/pages/splash_screen/get_started.dart';
 import 'package:flutter_final_project_12/pages/splash_screen/splash_screen.dart';
 
@@ -15,13 +16,15 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Final Project',
-      theme: ThemeData(primarySwatch: Colors.green),
+      title: 'Real Estate App',
+
+      // Initial route is SplashScreen
       initialRoute: '/',
       routes: {
         '/': (context) => const SplashScreen(),
         '/getstarted': (context) => const GetStartedScreen(),
         '/login': (context) => const LoginScreen(),
+        '/signup': (context) => const SignupScreen(),
         '/home': (context) => const HomeScreen(),
       },
     );
